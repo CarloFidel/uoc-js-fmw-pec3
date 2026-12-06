@@ -1,8 +1,9 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-
+import { ArticleItem } from './article-item/article-item';
+       
 @Component({
-  imports: [RouterOutlet],
+  imports: [ArticleItem, RouterOutlet],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
