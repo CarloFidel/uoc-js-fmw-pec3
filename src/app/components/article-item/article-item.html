@@ -1,12 +1,17 @@
-<article class="w-full max-w-sm overflow-hidden rounded-2xl bg-white shadow-md ring-2"
-  [class.ring-emerald-500]="article().isOnSale" [class.bg-emerald-50]="article().isOnSale"
-  [class.ring-zinc-200]="!article().isOnSale">
+<article class="w-full max-w-sm overflow-hidden rounded-2xl bg-white shadow-2xl ring-gray-200 ring-1"
+  [class.ring-zinc-100]="!article().isOnSale">
   <div class="relative">
-    <img class="h-56 w-full object-cover" [src]="article().imageUrl" [alt]="article().name" />
+    <img class="h-56 w-full object-cover hover:scale-105 transition-all duration-300 cursor-pointer shadow-md"
+      [src]="article().imageUrl" [alt]="article().name" />
     <span class="absolute top-3 left-3 rounded-full px-2.5 py-1 text-xs font-medium"
       [class.bg-emerald-600]="article().isOnSale" [class.text-white]="article().isOnSale"
       [class.bg-zinc-700]="!article().isOnSale" [class.text-zinc-100]="!article().isOnSale">
       {{ article().isOnSale ? 'En venta' : 'Sin stock' }}
+    </span>
+    <span class="absolute top-3 right-3 w-4 aspect-square rounded-full shadow-md " 
+      [class.bg-emerald-600]="article().isOnSale"
+      [class.text-white]="article().isOnSale" [class.bg-zinc-700]="!article().isOnSale"
+      [class.text-zinc-100]="!article().isOnSale">
     </span>
   </div>
 
@@ -22,9 +27,8 @@
     </p>
 
     @if (article().isOnSale) {
-    <div class="mt-1 flex items-center justify-between border-t border-zinc-200/80 pt-4">
-      <span class="text-sm text-zinc-600">Cantidad</span>
-      <div class="flex items-center gap-2">
+    <div class="mt-1 flex items-center justify-between border-t border-zinc-200/80 pt-2">
+      <div class="flex items-center gap-2 mt-2">
         <button type="button"
           class="flex h-8 w-8 items-center justify-center rounded-full border border-zinc-300 text-lg leading-none text-zinc-800 disabled:cursor-not-allowed disabled:opacity-30 active:bg-zinc-200 cursor-pointer"
           (click)="decrement()" [disabled]="counterSignal() === 0">
@@ -37,11 +41,18 @@
           {{ counterSignal() }}
         </span>
         <button type="button"
-          class="flex h-8 w-8 items-center justify-center rounded-full bg-zinc-900 text-lg leading-none text-white cursor-pointer active:bg-zinc-600"
+          class="flex h-8 w-8 items-center justify-center rounded-full text-lg border border-zinc-300 leading-none text-zinc-800 cursor-pointer active:bg-zinc-200"
           (click)="increment()">
           +
         </button>
       </div>
+      @if (counterSignal() > 0) {
+      <button type="button"
+        class="rounded-full cursor-pointer bg-zinc-900 px-4 py-2 text-sm font-medium text-white hover:bg-zinc-800">
+        Agregar al carrito
+      </button>
+
+      }
     </div>
     }
   </div>
