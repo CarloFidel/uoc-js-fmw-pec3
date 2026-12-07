@@ -1,5 +1,5 @@
 import { Component, signal } from '@angular/core';
-import { Article } from '../models/article';
+import { Article } from '../../models/article';
 import { NgClass } from '@angular/common';
 
 @Component({
@@ -13,18 +13,17 @@ export class ArticleItem {
     name: 'Camara Canon EOS R5',
     imageUrl: '/assets/camara-canon.png',
     price: 100,
-    isOnSale: false,
+    isOnSale: true,
     quantityInCart: 4,
   });
 
+  counterSignal = signal(0);
+
   increment(): void {
-    this.article.update((a) => ({ ...a, quantityInCart: a.quantityInCart + 1 }));
+    this.counterSignal.update((c) => c + 1);
   }
 
   decrement(): void {
-    this.article.update((a) => ({
-      ...a,
-      quantityInCart: a.quantityInCart > 0 ? a.quantityInCart - 1 : 0,
-    }));
+    this.counterSignal.update((c) => c > 0 ? c - 1 : 0);
   }
 }

@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
-import { ArticleItem } from './article-item/article-item';
+import { RouterOutlet } from '@angular/router';
+import { Navbar } from './components/shared/navbar/navbar';
 
 @Component({
-  imports: [ArticleItem],
+  imports: [RouterOutlet, Navbar],
   selector: 'app-root',
   templateUrl: './app.html',
 })
