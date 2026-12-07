@@ -1,8 +1,9 @@
 import { Component, signal } from '@angular/core';
 import { Article } from '../models/article';
+import { NgClass } from '@angular/common';
 
 @Component({
-  imports: [],
+  imports: [NgClass],
   selector: 'app-article-item',
   templateUrl: './article-item.html',
 })
@@ -12,7 +13,7 @@ export class ArticleItem {
     name: 'Camara Canon EOS R5',
     imageUrl: '/assets/camara-canon.png',
     price: 100,
-    isOnSale: true,
+    isOnSale: false,
     quantityInCart: 4,
   });
 

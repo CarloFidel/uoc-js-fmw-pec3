@@ -25,32 +25,42 @@
     <h2 class="text-lg font-semibold tracking-tight text-zinc-900">
       {{ article().name }}
     </h2>
-    <p class="text-2xl font-semibold text-zinc-900">{{ article().price }} €</p>
+    <p
+      class="text-2xl font-semibold"
+      [ngClass]="{
+        'text-zinc-400': !article().isOnSale,
+        'text-zinc-900': article().isOnSale
+      }"
+    >
+      {{ article().price }} €
+    </p>
 
-    <div class="mt-1 flex items-center justify-between border-t border-zinc-200/80 pt-4">
-      <span class="text-sm text-zinc-600">Cantidad</span>
-      <div class="flex items-center gap-2">
-        <button
-          type="button"
-          class="flex h-8 w-8 items-center justify-center rounded-full border border-zinc-300 text-lg leading-none text-zinc-800 disabled:cursor-not-allowed disabled:opacity-30 active:bg-zinc-200 cursor-pointer"
-          (click)="decrement()"
-          [disabled]="article().quantityInCart === 0"
-          aria-label="Quitar unidad"
-        >
-          −
-        </button>
-        <span class="w-6 text-center text-sm font-medium tabular-nums">
-          {{ article().quantityInCart }}
-        </span>
-        <button
-          type="button"
-          class="flex h-8 w-8 items-center justify-center rounded-full bg-zinc-900 text-lg leading-none text-white cursor-pointer active:bg-zinc-600 "
-          (click)="increment()"
-          aria-label="Añadir unidad"
-        >
-          +
-        </button>
+    @if (article().isOnSale) {
+      <div class="mt-1 flex items-center justify-between border-t border-zinc-200/80 pt-4">
+        <span class="text-sm text-zinc-600">Cantidad</span>
+        <div class="flex items-center gap-2">
+          <button
+            type="button"
+            class="flex h-8 w-8 items-center justify-center rounded-full border border-zinc-300 text-lg leading-none text-zinc-800 disabled:cursor-not-allowed disabled:opacity-30 active:bg-zinc-200 cursor-pointer"
+            (click)="decrement()"
+            [disabled]="article().quantityInCart === 0"
+            aria-label="Quitar unidad"
+          >
+            −
+          </button>
+          <span class="w-6 text-center text-sm font-medium tabular-nums">
+            {{ article().quantityInCart }}
+          </span>
+          <button
+            type="button"
+            class="flex h-8 w-8 items-center justify-center rounded-full bg-zinc-900 text-lg leading-none text-white cursor-pointer active:bg-zinc-600"
+            (click)="increment()"
+            aria-label="Añadir unidad"
+          >
+            +
+          </button>
+        </div>
       </div>
-    </div>
+    }
   </div>
 </article>
