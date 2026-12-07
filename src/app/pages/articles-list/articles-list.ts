@@ -1,5 +1,5 @@
 import { Component, signal } from '@angular/core';
-import { Article } from '../../models/article';
+import { Article } from '../../interfaces/article.interface';
 
 @Component({
   imports: [],
@@ -8,6 +8,7 @@ import { Article } from '../../models/article';
 export class ArticlesList {
   articles = signal<Article[]>([
     {
+      id: 1,
       name: 'Article 1',
       imageUrl: '/assets/images/bicycle.jpg',
       price: 100,
@@ -15,6 +16,7 @@ export class ArticlesList {
       quantityInCart: 0,
     },
     {
+      id: 2,
       name: 'Article 2',
       imageUrl: '/assets/images/camara-kodak.jpg',
       price: 200,
@@ -23,6 +25,7 @@ export class ArticlesList {
     },
 
     {
+      id: 3,
       name: 'Article 3',
       imageUrl: '/assets/images/game-boy.jpg',
       price: 300,
@@ -34,6 +37,7 @@ export class ArticlesList {
   addArticleToList(article: Article) {
 
     const newArticle: Article = {
+      id: article.id,
       name: article.name,
       imageUrl: article.imageUrl,
       price: article.price,

@@ -5,6 +5,7 @@
       <li>
         <a
           routerLink="/"
+          [routerLinkActiveOptions]="{ exact: true }"
           routerLinkActive="bg-zinc-900! text-white! hover:bg-zinc-800! hover:text-white!"
           class="rounded-full px-3 py-1.5 text-sm text-zinc-600 transition-colors hover:bg-zinc-100 hover:text-zinc-900"
         >
@@ -14,7 +15,6 @@
       <li>
         <a
           routerLink="/articles"
-          [routerLinkActiveOptions]="{ exact: true }"
           routerLinkActive="bg-zinc-900! text-white! hover:bg-zinc-800! hover:text-white!"
           class="rounded-full px-3 py-1.5 text-sm text-zinc-600 transition-colors hover:bg-zinc-100 hover:text-zinc-900"
         >

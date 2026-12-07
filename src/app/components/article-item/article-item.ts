@@ -1,29 +1,33 @@
-import { Component, signal } from '@angular/core';
-import { Article } from '../../models/article';
+import { Component, input, output,  ChangeDetectionStrategy, } from '@angular/core';
+import type { Article, ArticleQuantityChange } from '../../interfaces';
 import { NgClass } from '@angular/common';
 
 @Component({
   imports: [NgClass],
   selector: 'app-article-item',
   templateUrl: './article-item.html',
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ArticleItem {
-  article = signal<Article>({
-    id: 1,
-    name: 'Camara Canon EOS R5',
-    imageUrl: '/assets/camara-canon.png',
-    price: 100,
-    isOnSale: true,
-    quantityInCart: 4,
-  });
-
-  counterSignal = signal(0);
+  article = input.required<Article>();
+  articleQuantityChange = output<ArticleQuantityChange>();
 
   increment(): void {
-    this.counterSignal.update((c) => c + 1);
+    const current = this.article();
+    this.articleQuantityChange.emit({
+      article: current,
+      quantity: current.quantityInCart + 1,
+    });
   }
 
   decrement(): void {
-    this.counterSignal.update((c) => c > 0 ? c - 1 : 0);
+    const current = this.article();
+    if (current.quantityInCart === 0) {
+      return;
+    }
+    this.articleQuantityChange.emit({
+      article: current,
+      quantity: current.quantityInCart - 1,
+    });
   }
 }
