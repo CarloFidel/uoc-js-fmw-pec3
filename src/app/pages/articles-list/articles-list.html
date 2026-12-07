@@ -1,1 +1,15 @@
-<p>articles-list works!</p>
+<article>
+    <ol>
+        @for (article of articles(); track article.name) {
+            <li>
+               {{ article.name }}
+               <img [src]="article.imageUrl" [alt]="article.name" />
+               <p>{{ article.price }}</p>
+               <p>{{ article.isOnSale ? 'On Sale' : 'Not on Sale' }}</p>
+               <p>{{ article.quantityInCart }}</p>
+            </li>
+        }
+
+    </ol>
+
+</article>
