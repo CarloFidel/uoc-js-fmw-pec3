@@ -1,0 +1,193 @@
+{
+    "allCategories": [
+        "fotografía",
+        "audio",
+        "videojuegos",
+        "coleccionismo",
+        "decoración",
+        "juguetes",
+        "deporte"
+    ],
+    "products": [
+    {
+        "name": "Cámara Polaroid 600",
+        "SKU": "CAM-POL-600-1985", 
+        "secundHand": true,
+        "categories": ["fotografía", "coleccionismo"],
+        "epoch": 1985,
+        "state": "good_conservation",
+        "price": 49.99
+    },
+    {
+        "name": "Walkman Sony WM-FX195",
+        "SKU": "WAL-SONY-FX195-1992",
+        "secundHand": true,
+        "categories": ["audio", "coleccionismo"],
+        "epoch": 1992,
+        "state": "excellent",
+        "price": 34.5
+    },
+    {
+        "name": "Consola Nintendo NES",
+        "SKU": "CON-NES-1987",
+        "secundHand": true,
+        "categories": ["videojuegos", "coleccionismo"],
+        "epoch": 1987,
+        "state": "good_conservation",
+        "price": 120
+    },
+    {
+        "name": "Teléfono de disco rojo",
+        "SKU": "TEL-DISCO-ROJO-1978",
+        "secundHand": true,
+        "categories": ["decoración", "coleccionismo"],
+        "epoch": 1978,
+        "state": "bad_conservation",
+        "price": 25
+    },
+    {
+        "name": "Vinilo The Beatles - Abbey Road",
+        "SKU": "VIN-BEATLES-ABBEY-1969",
+        "secundHand": true,
+        "categories": ["coleccionismo"],
+        "epoch": 1969,
+        "state": "has_defects",
+        "price": 18.5
+    },
+    {
+        "name": "Lámpara de lava azul",
+        "SKU": "LAM-LAVA-AZUL-2020",
+        "secundHand": false,
+        "categories": ["decoración"],
+        "epoch": 2020,
+        "state": "has_new",
+        "price": 29.99
+    },
+    {
+        "name": "Reloj Casio F-91W",
+        "SKU": "REL-CASIO-F91W-2023",
+        "secundHand": false,
+        "categories": ["coleccionismo"],
+        "epoch": 2023,
+        "state": "has_new",
+        "price": 17.95
+    },
+    {
+        "name": "Máquina de escribir Olivetti Lettera 32",
+        "SKU": "MAQ-OLIV-32-1972",
+        "secundHand": true,
+        "categories": ["coleccionismo"],
+        "epoch": 1972,
+        "state": "good_conservation",
+        "price": 65
+    },
+    {
+        "name": "Game Boy Color",
+        "SKU": "GBC-NINTENDO-1999",
+        "secundHand": true,
+        "categories": ["videojuegos", "coleccionismo"],
+        "epoch": 1999,
+        "state": "excellent",
+        "price": 95
+    },
+    {
+        "name": "Cámara Super 8 Canon 514XL",
+        "SKU": "CAM-SUPER8-514XL-1976",
+        "secundHand": true,
+        "categories": ["fotografía", "coleccionismo"],
+        "epoch": 1976,
+        "state": "bad_conservation",
+        "price": 40
+    },
+    {
+        "name": "Radio Grundig Yacht Boy 210",
+        "SKU": "RAD-GRUNDIG-YB210-1980",
+        "secundHand": true,
+        "categories": ["audio", "coleccionismo"],
+        "epoch": 1980,
+        "state": "good_conservation",
+        "price": 32
+    },
+    {
+        "name": "Patinete clásico de madera",
+        "SKU": "PAT-MADERA-1965",
+        "secundHand": true,
+        "categories": ["juguetes", "coleccionismo"],
+        "epoch": 1965,
+        "state": "bad_conservation",
+        "price": 22
+    },
+    {
+        "name": "Cámara digital Kodak EasyShare",
+        "SKU": "CAM-KODAK-EASY-2008",
+        "secundHand": false,
+        "categories": ["fotografía", "coleccionismo"],
+        "epoch": 2008,
+        "state": "has_new",
+        "price": 55
+    },
+    {
+        "name": "Bicicleta BH clásica",
+        "SKU": "BICI-BH-1982",
+        "secundHand": true,
+        "categories": ["deporte", "coleccionismo"],
+        "epoch": 1982,
+        "state": "good_conservation",
+        "price": 80
+    },
+    {
+        "name": "Coche de Scalextric vintage",
+        "SKU": "COCHE-SCALEX-1975",
+        "secundHand": true,
+        "categories": ["juguetes", "coleccionismo"],
+        "epoch": 1975,
+        "state": "has_defects",
+        "price": 15
+    },
+    {
+        "name": "Altavoz Vintage Philips",
+        "SKU": "ALT-PHILIPS-1988",
+        "secundHand": true,
+        "categories": ["audio", "coleccionismo"],
+        "epoch": 1988,
+        "state": "good_conservation",
+        "price": 38
+    },
+    {
+        "name": "Cámara Olympus Trip 35",
+        "SKU": "CAM-OLYMPUS-TRIP35-1975",
+        "secundHand": true,
+        "categories": ["fotografía", "coleccionismo"],
+        "epoch": 1975,
+        "state": "excellent",
+        "price": 60
+    },
+    {
+        "name": "Set de pesas retro",
+        "SKU": "SET-PESAS-RETRO-1990",
+        "secundHand": true,
+        "categories": ["deporte", "coleccionismo"],
+        "epoch": 1990,
+        "state": "good_conservation",
+        "price": 45
+    },
+    {
+        "name": "Muñeca clásica española",
+        "SKU": "MUN-ESPA-1970",
+        "secundHand": true,
+        "categories": ["juguetes", "coleccionismo"],
+        "epoch": 1970,
+        "state": "bad_conservation",
+        "price": 20
+    },
+    {
+        "name": "Lámpara de escritorio años 60",
+        "SKU": "LAM-ESCR-1965",
+        "secundHand": true,
+        "categories": ["decoración", "coleccionismo"],
+        "epoch": 1965,
+        "state": "has_defects",
+        "price": 27
+    }
+    ]
+}
