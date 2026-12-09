@@ -1,43 +1,72 @@
 <nav class="sticky top-0 z-10 border-b border-zinc-200 bg-white">
   <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
-    <a routerLink="/" class="text-sm font-semibold tracking-tight text-zinc-900">Ecommerce</a>
+    <button
+      type="button"
+      class="text-sm font-semibold tracking-tight text-zinc-900"
+      (click)="selectView('home')"
+    >
+      Ecommerce
+    </button>
     <ul class="flex flex-wrap items-center gap-1">
       <li>
-        <a
-          routerLink="/"
-          [routerLinkActiveOptions]="{ exact: true }"
-          routerLinkActive="bg-zinc-900! text-white! hover:bg-zinc-800! hover:text-white!"
-          class="rounded-full px-3 py-1.5 text-sm text-zinc-600 transition-colors hover:bg-zinc-100 hover:text-zinc-900"
+        <button
+          type="button"
+          class="rounded-full px-3 py-1.5 text-sm transition-colors"
+          [class.bg-zinc-900]="currentView() === 'home'"
+          [class.text-white]="currentView() === 'home'"
+          [class.hover:bg-zinc-800]="currentView() === 'home'"
+          [class.text-zinc-600]="currentView() !== 'home'"
+          [class.hover:bg-zinc-100]="currentView() !== 'home'"
+          [class.hover:text-zinc-900]="currentView() !== 'home'"
+          (click)="selectView('home')"
         >
           Inicio
-        </a>
+        </button>
       </li>
       <li>
-        <a
-          routerLink="/articles"
-          routerLinkActive="bg-zinc-900! text-white! hover:bg-zinc-800! hover:text-white!"
-          class="rounded-full px-3 py-1.5 text-sm text-zinc-600 transition-colors hover:bg-zinc-100 hover:text-zinc-900"
+        <button
+          type="button"
+          class="rounded-full px-3 py-1.5 text-sm transition-colors"
+          [class.bg-zinc-900]="currentView() === 'articles'"
+          [class.text-white]="currentView() === 'articles'"
+          [class.hover:bg-zinc-800]="currentView() === 'articles'"
+          [class.text-zinc-600]="currentView() !== 'articles'"
+          [class.hover:bg-zinc-100]="currentView() !== 'articles'"
+          [class.hover:text-zinc-900]="currentView() !== 'articles'"
+          (click)="selectView('articles')"
         >
           Artículos
-        </a>
+        </button>
       </li>
       <li>
-        <a
-          routerLink="/new-article-template"
-          routerLinkActive="bg-zinc-900! text-white! hover:bg-zinc-800! hover:text-white!"
-          class="rounded-full px-3 py-1.5 text-sm text-zinc-600 transition-colors hover:bg-zinc-100 hover:text-zinc-900"
+        <button
+          type="button"
+          class="rounded-full px-3 py-1.5 text-sm transition-colors"
+          [class.bg-zinc-900]="currentView() === 'template'"
+          [class.text-white]="currentView() === 'template'"
+          [class.hover:bg-zinc-800]="currentView() === 'template'"
+          [class.text-zinc-600]="currentView() !== 'template'"
+          [class.hover:bg-zinc-100]="currentView() !== 'template'"
+          [class.hover:text-zinc-900]="currentView() !== 'template'"
+          (click)="selectView('template')"
         >
           Nuevo artículo template
-        </a>
+        </button>
       </li>
       <li>
-        <a
-          routerLink="/new-article-reactive"
-          routerLinkActive="bg-zinc-900! text-white! hover:bg-zinc-800! hover:text-white!"
-          class="rounded-full px-3 py-1.5 text-sm text-zinc-600 transition-colors hover:bg-zinc-100 hover:text-zinc-900"
+        <button
+          type="button"
+          class="rounded-full px-3 py-1.5 text-sm transition-colors"
+          [class.bg-zinc-900]="currentView() === 'reactive'"
+          [class.text-white]="currentView() === 'reactive'"
+          [class.hover:bg-zinc-800]="currentView() === 'reactive'"
+          [class.text-zinc-600]="currentView() !== 'reactive'"
+          [class.hover:bg-zinc-100]="currentView() !== 'reactive'"
+          [class.hover:text-zinc-900]="currentView() !== 'reactive'"
+          (click)="selectView('reactive')"
         >
           Nuevo artículo reactivo
-        </a>
+        </button>
       </li>
     </ul>
   </div>

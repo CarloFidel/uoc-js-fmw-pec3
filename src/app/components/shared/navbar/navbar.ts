@@ -1,9 +1,16 @@
-import { Component } from '@angular/core';
-import { RouterLink, RouterLinkActive } from '@angular/router';
+import { Component, input, output } from '@angular/core';
+
+export type AppView = 'home' | 'articles' | 'template' | 'reactive';
 
 @Component({
-  imports: [RouterLink, RouterLinkActive],
   selector: 'app-navbar',
   templateUrl: './navbar.html',
 })
-export class Navbar {}
+export class Navbar {
+  currentView = input<AppView>('home');
+  viewChange = output<AppView>();
+
+  selectView(view: AppView): void {
+    this.viewChange.emit(view);
+  }
+}

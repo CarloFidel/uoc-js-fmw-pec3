@@ -1,6 +1,14 @@
 <div class="flex min-h-dvh flex-col bg-zinc-100">
-  <app-navbar />
+  <app-navbar [currentView]="view()" (viewChange)="onViewChange($event)" />
   <main class="flex flex-1 flex-col justify-center p-6">
-    <router-outlet />
+    @if (view() === 'home' || view() === 'articles') {
+      <app-article-list />
+    }
+    @if (view() === 'template') {
+      <app-article-new-template />
+    }
+    @if (view() === 'reactive') {
+      <app-article-new-reactive />
+    }
   </main>
 </div>
