@@ -1,59 +1,22 @@
-# Ecommerce
+# Ecommerce — PEC3
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+Login UOC: cftaboada
+Nombre y apellidos: Carlo Fidel Taboada Petersson
 
-## Development server
+**Para corregir esta PEC hay que usar la rama `artificial-routing-pec3`**, no `main`.
 
-To start a local development server, run:
+El `README.md` que pide el enunciado está en la raíz de `PEC3/` (`../../README.md` respecto a esta carpeta). Ahí van login UOC, nombre y la descripción de la práctica.
 
-```bash
-ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Arranque (rama: artificial-routing-pec3) 
 
 ```bash
-ng generate component component-name
+git checkout artificial-routing-pec3
+pnpm install
+pnpm start
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Navegador: `http://localhost:4200/`.
 
-```bash
-ng generate --help
-```
+## Resumen de lo implementado
 
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Navegación con **`@if`** (sin router). Vistas: Inicio y Artículos → `article-list`; Nuevo artículo template → formulario template-driven; Nuevo artículo reactivo → formulario reactivo (`articleForm`, `NameArticleValidator`).

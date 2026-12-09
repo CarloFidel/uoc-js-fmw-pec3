@@ -34,7 +34,6 @@ yarn-error.log
 
 # Miscellaneous
 /.angular
-/docs
 /capturas
 .sass-cache/
 /connect.lock
